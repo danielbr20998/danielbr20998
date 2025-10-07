@@ -12,11 +12,11 @@ Possuo formação complementar em **Python para Data Science 🐍📊** pelo **S
 - 🔭 Física  
 
 Minha principal linguagem de programação é o **Python 🐍**, que utilizo tanto para estudos quanto para desenvolvimento de projetos práticos.  
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)  
 
 ---
 
 ## 🌐 Redes
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-sidrim-b89055382/)  
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dantasdan)  
