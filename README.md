@@ -1,3 +1,4 @@
+<img width="1707" height="283" alt="image" src="https://github.com/user-attachments/assets/6e6eb8ce-003e-480d-849d-bd3905741afa" />
 
 # Sobre mim 👨‍💻
 
